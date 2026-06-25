@@ -1,0 +1,119 @@
+seed: 42
+
+data:
+  rag_case_table: data/rag_case_table.csv
+  rag_feature_meta: data/rag_feature_meta.csv
+
+train:
+  folds: 5
+  batch_size: 64
+  max_epochs: 80
+  patience: 15
+  progress_interval: 5
+
+model:
+  hid: 128
+  emb: 64
+  dropout: 0.2
+
+optim:
+  lr: 0.001
+  weight_decay: 0.0001
+
+# CerviRAG module switches
+switches:
+  enable_phase: true
+  enable_counter: true
+  enable_iterative: true
+
+# Stage-Aware Support Retrieval
+phase_retrieval:
+  w_start: 0.15
+  w_early: 0.08
+  w_mid: 0.08
+  w_late: 0.12
+  w_end: 0.17
+  w_derived: 0.2
+  w_baseline: 0.12
+  w_blood: 0.16
+  w_scc: 0.14
+  w_tumor: 0.14
+  w_fused: 0.4
+  k_support: 5
+
+# Counter-Evidence Retrieval
+counter_retrieval:
+  k_counter: 6
+  w_support: 0.55
+  w_counter: 0.45
+
+# Iterative Role-Completion Retrieval
+iterative_retrieval:
+  max_rounds: 2
+  min_evidence_per_role: 3
+  enable_role_completion: true
+
+output:
+  save_fold_models: true
+  save_oof_probs: true
+  save_eval_report: true
+
+regularization:
+  aux_base_loss_weight: 0.2
+  consistency_loss_weight: 0.05
+  consistency_temperature: 1.5
+  sparsity_phase_weight: 0.02
+  sparsity_counter_weight: 0.02
+  sparsity_iterative_weight: 0.005
+  aux_base_final_scale: 0.7
+  consistency_final_scale: 0.3
+  sparsity_phase_final_scale: 0.7
+  sparsity_counter_final_scale: 0.2
+  sparsity_iterative_final_scale: 0.8
+
+stage_training:
+  stage3_ratio_a: 0.3
+  stage3_ratio_b: 0.25
+  stage2_ratio_a: 0.45
+
+hard_sample_counter:
+  counter_hard_threshold: 0.35
+  counter_hard_sharpness: 12.0
+  counter_hard_bonus: 0.5
+
+# Generic LLM decision layer configuration.
+# Do not upload real API keys, private endpoints, or specific model names.
+# Fill these fields locally or override them with environment variables.
+llm_head:
+  enabled: true
+  provider: openai_compatible
+  api_mode: chat_completions
+  model: your_llm_model_name
+  api_key: ""
+  api_key_env: LLM_API_KEY
+  base_url: https://your-llm-endpoint.example.com/v1
+
+  timeout_seconds: 180
+  temperature: 0.0
+  llm_max_retries: 2
+  llm_retry_sleep: 3.0
+  max_output_tokens: 180
+
+  call_mode: full
+  uncertainty_threshold: 0.0
+  max_samples_per_fold: -1
+
+  max_support_examples: 2
+  max_counter_examples: 1
+  max_iterative_roles: 1
+  max_features_per_section: 30
+
+  strict_mode: false
+  include_base_probs: false
+  include_rag_vectors: false
+  save_raw_outputs: false
+
+  class_names:
+    - 7Gyx4f
+    - 6Gyx5f
+    - 7Gyx5f

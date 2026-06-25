@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Private data
+data/*.csv
+data/*.xlsx
+!data/rag_feature_meta_template.csv
+!data/.gitkeep
+
+# Experiment outputs
+outputs/
+plot_results/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.json
+*.pkl
+*.pickle
+eval_report.txt
+config_used.yaml
+
+# Secrets and local environment
+.env
+*.key
+secrets.*
