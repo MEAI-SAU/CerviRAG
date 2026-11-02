@@ -1,0 +1,122 @@
+﻿feature,feature_cn,role,stage,type,source,is_target,use_for_retrieval,use_for_counterevidence,use_for_prompt
+Patient_id,患者编号,id,none,id,admin,0,0,0,0
+Label_name,方案名称,label,none,label,admin,0,0,0,0
+Label,方案标签,label,none,label,admin,1,0,0,0
+Age,年龄,baseline,start,raw,clinical,0,1,1,1
+Pathology,病理,baseline,start,raw,clinical,0,1,1,1
+figo_stage,FIGO分期,baseline,start,raw,clinical,0,1,1,1
+Blood sugar_1,治疗前空腹血糖,blood,start,raw,blood,0,1,1,1
+Leukocyte_1,白细胞计数第1阶段,blood,start,raw,blood,0,1,1,1
+Leukocyte_2,白细胞计数第2阶段,blood,early,raw,blood,0,1,1,1
+Leukocyte_3,白细胞计数第3阶段,blood,late,raw,blood,0,1,1,1
+Leukocyte_4,白细胞计数第4阶段,blood,end,raw,blood,0,1,1,1
+Leukocyte_delta_12,白细胞计数12阶段变化,blood,derived,delta,blood,0,1,1,1
+Leukocyte_delta_23,白细胞计数23阶段变化,blood,derived,delta,blood,0,1,1,1
+Leukocyte_delta_34,白细胞计数34阶段变化,blood,derived,delta,blood,0,1,1,1
+Leukocyte_delta_14,白细胞计数14阶段变化,blood,derived,delta,blood,0,1,1,1
+Leukocyte_slope_14,白细胞计数整体趋势,blood,derived,trend,blood,0,1,1,1
+Leukocyte_mean_1234,白细胞计数四阶段均值,blood,derived,summary,blood,0,1,1,1
+Leukocyte_std_1234,白细胞计数四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Leukocyte_min_1234,白细胞计数四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Leukocyte_max_1234,白细胞计数四阶段最大值,blood,derived,summary,blood,0,1,1,1
+Lymphocyte_1,淋巴细胞计数第1阶段,blood,start,raw,blood,0,1,1,1
+Lymphocyte_2,淋巴细胞计数第2阶段,blood,early,raw,blood,0,1,1,1
+Lymphocyte_3,淋巴细胞计数第3阶段,blood,late,raw,blood,0,1,1,1
+Lymphocyte_4,淋巴细胞计数第4阶段,blood,end,raw,blood,0,1,1,1
+Lymphocyte_delta_12,淋巴细胞计数12阶段变化,blood,derived,delta,blood,0,1,1,1
+Lymphocyte_delta_23,淋巴细胞计数23阶段变化,blood,derived,delta,blood,0,1,1,1
+Lymphocyte_delta_34,淋巴细胞计数34阶段变化,blood,derived,delta,blood,0,1,1,1
+Lymphocyte_delta_14,淋巴细胞计数14阶段变化,blood,derived,delta,blood,0,1,1,1
+Lymphocyte_slope_14,淋巴细胞计数整体趋势,blood,derived,trend,blood,0,1,1,1
+Lymphocyte_mean_1234,淋巴细胞计数四阶段均值,blood,derived,summary,blood,0,1,1,1
+Lymphocyte_std_1234,淋巴细胞计数四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Lymphocyte_min_1234,淋巴细胞计数四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Lymphocyte_max_1234,淋巴细胞计数四阶段最大值,blood,derived,summary,blood,0,1,1,1
+Granulocyte_1,粒细胞计数第1阶段,blood,start,raw,blood,0,1,1,1
+Granulocyte_2,粒细胞计数第2阶段,blood,early,raw,blood,0,1,1,1
+Granulocyte_3,粒细胞计数第3阶段,blood,late,raw,blood,0,1,1,1
+Granulocyte_4,粒细胞计数第4阶段,blood,end,raw,blood,0,1,1,1
+Granulocyte_delta_12,粒细胞计数12阶段变化,blood,derived,delta,blood,0,1,1,1
+Granulocyte_delta_23,粒细胞计数23阶段变化,blood,derived,delta,blood,0,1,1,1
+Granulocyte_delta_34,粒细胞计数34阶段变化,blood,derived,delta,blood,0,1,1,1
+Granulocyte_delta_14,粒细胞计数14阶段变化,blood,derived,delta,blood,0,1,1,1
+Granulocyte_slope_14,粒细胞计数整体趋势,blood,derived,trend,blood,0,1,1,1
+Granulocyte_mean_1234,粒细胞计数四阶段均值,blood,derived,summary,blood,0,1,1,1
+Granulocyte_std_1234,粒细胞计数四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Granulocyte_min_1234,粒细胞计数四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Granulocyte_max_1234,粒细胞计数四阶段最大值,blood,derived,summary,blood,0,1,1,1
+Red blood cells_1,红细胞计数第1阶段,blood,start,raw,blood,0,1,1,1
+Red blood cells_2,红细胞计数第2阶段,blood,early,raw,blood,0,1,1,1
+Red blood cells_3,红细胞计数第3阶段,blood,late,raw,blood,0,1,1,1
+Red blood cells_4,红细胞计数第4阶段,blood,end,raw,blood,0,1,1,1
+Red blood cells_delta_12,红细胞计数12阶段变化,blood,derived,delta,blood,0,1,1,1
+Red blood cells_delta_23,红细胞计数23阶段变化,blood,derived,delta,blood,0,1,1,1
+Red blood cells_delta_34,红细胞计数34阶段变化,blood,derived,delta,blood,0,1,1,1
+Red blood cells_delta_14,红细胞计数14阶段变化,blood,derived,delta,blood,0,1,1,1
+Red blood cells_slope_14,红细胞计数整体趋势,blood,derived,trend,blood,0,1,1,1
+Red blood cells_mean_1234,红细胞计数四阶段均值,blood,derived,summary,blood,0,1,1,1
+Red blood cells_std_1234,红细胞计数四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Red blood cells_min_1234,红细胞计数四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Red blood cells_max_1234,红细胞计数四阶段最大值,blood,derived,summary,blood,0,1,1,1
+Hemoglobin_1,血红蛋白浓度第1阶段,blood,start,raw,blood,0,1,1,1
+Hemoglobin_2,血红蛋白浓度第2阶段,blood,early,raw,blood,0,1,1,1
+Hemoglobin_3,血红蛋白浓度第3阶段,blood,late,raw,blood,0,1,1,1
+Hemoglobin_4,血红蛋白浓度第4阶段,blood,end,raw,blood,0,1,1,1
+Hemoglobin_delta_12,血红蛋白浓度12阶段变化,blood,derived,delta,blood,0,1,1,1
+Hemoglobin_delta_23,血红蛋白浓度23阶段变化,blood,derived,delta,blood,0,1,1,1
+Hemoglobin_delta_34,血红蛋白浓度34阶段变化,blood,derived,delta,blood,0,1,1,1
+Hemoglobin_delta_14,血红蛋白浓度14阶段变化,blood,derived,delta,blood,0,1,1,1
+Hemoglobin_slope_14,血红蛋白浓度整体趋势,blood,derived,trend,blood,0,1,1,1
+Hemoglobin_mean_1234,血红蛋白浓度四阶段均值,blood,derived,summary,blood,0,1,1,1
+Hemoglobin_std_1234,血红蛋白浓度四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Hemoglobin_min_1234,血红蛋白浓度四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Hemoglobin_max_1234,血红蛋白浓度四阶段最大值,blood,derived,summary,blood,0,1,1,1
+Platelets_1,血小板计数第1阶段,blood,start,raw,blood,0,1,1,1
+Platelets_2,血小板计数第2阶段,blood,early,raw,blood,0,1,1,1
+Platelets_3,血小板计数第3阶段,blood,late,raw,blood,0,1,1,1
+Platelets_4,血小板计数第4阶段,blood,end,raw,blood,0,1,1,1
+Platelets_delta_12,血小板计数12阶段变化,blood,derived,delta,blood,0,1,1,1
+Platelets_delta_23,血小板计数23阶段变化,blood,derived,delta,blood,0,1,1,1
+Platelets_delta_34,血小板计数34阶段变化,blood,derived,delta,blood,0,1,1,1
+Platelets_delta_14,血小板计数14阶段变化,blood,derived,delta,blood,0,1,1,1
+Platelets_slope_14,血小板计数整体趋势,blood,derived,trend,blood,0,1,1,1
+Platelets_mean_1234,血小板计数四阶段均值,blood,derived,summary,blood,0,1,1,1
+Platelets_std_1234,血小板计数四阶段标准差,blood,derived,summary,blood,0,1,1,1
+Platelets_min_1234,血小板计数四阶段最小值,blood,derived,summary,blood,0,1,1,1
+Platelets_max_1234,血小板计数四阶段最大值,blood,derived,summary,blood,0,1,1,1
+SCC-Ag_1,SCC-Ag开始,scc,start,raw,marker,0,1,1,1
+SCC-Ag_2,SCC-Ag中期,scc,mid,raw,marker,0,1,1,1
+SCC-Ag_3,SCC-Ag结束,scc,end,raw,marker,0,1,1,1
+SCC-Ag_delta_12,SCC-Ag12阶段变化,scc,derived,delta,marker,0,1,1,1
+SCC-Ag_delta_23,SCC-Ag23阶段变化,scc,derived,delta,marker,0,1,1,1
+SCC-Ag_delta_13,SCC-Ag13阶段变化,scc,derived,delta,marker,0,1,1,1
+SCC-Ag_ratio_12,SCC-Ag12阶段比值,scc,derived,ratio,marker,0,1,1,1
+SCC-Ag_ratio_13,SCC-Ag13阶段比值,scc,derived,ratio,marker,0,1,1,1
+SCC-Ag_drop_rate_12,SCC-Ag12阶段下降率,scc,derived,shrinkage,marker,0,1,1,1
+SCC-Ag_drop_rate_13,SCC-Ag13阶段下降率,scc,derived,shrinkage,marker,0,1,1,1
+US length_1,超声开始长度,tumor,start,raw,imaging,0,1,1,1
+US width_1,超声开始宽度,tumor,start,raw,imaging,0,1,1,1
+US area_1,超声开始面积,tumor,start,raw,imaging,0,1,1,1
+MRI length_1,MRI开始长度,tumor,start,raw,imaging,0,1,1,1
+MRI width_1,MRI开始宽度,tumor,start,raw,imaging,0,1,1,1
+MRI area_1,MRI开始面积,tumor,start,raw,imaging,0,1,1,1
+US length_2,超声结束长度,tumor,end,raw,imaging,0,1,1,1
+US width_2,超声结束宽度,tumor,end,raw,imaging,0,1,1,1
+US area_2,超声结束面积,tumor,end,raw,imaging,0,1,1,1
+MRI length_2,MRI结束长度,tumor,end,raw,imaging,0,1,1,1
+MRI width_2,MRI结束宽度,tumor,end,raw,imaging,0,1,1,1
+MRI area_2,MRI结束面积,tumor,end,raw,imaging,0,1,1,1
+US length_delta,超声长度变化量,tumor,derived,delta,imaging,0,1,1,1
+US width_delta,超声宽度变化量,tumor,derived,delta,imaging,0,1,1,1
+US area_delta,超声面积变化量,tumor,derived,delta,imaging,0,1,1,1
+MRI length_delta,MRI长度变化量,tumor,derived,delta,imaging,0,1,1,1
+MRI width_delta,MRI宽度变化量,tumor,derived,delta,imaging,0,1,1,1
+MRI area_delta,MRI面积变化量,tumor,derived,delta,imaging,0,1,1,1
+US length_shrink_rate,超声长度缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+US width_shrink_rate,超声宽度缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+US area_shrink_rate,超声面积缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+MRI length_shrink_rate,MRI长度缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+MRI width_shrink_rate,MRI宽度缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+MRI area_shrink_rate,MRI面积缩小率,tumor,derived,shrinkage,imaging,0,1,1,1
+cross_modal_mean_shrink,影像平均退缩率,tumor,derived,summary,imaging,0,1,1,1
+cross_modal_gap,超声与MRI退缩差异,tumor,derived,summary,imaging,0,1,1,1
